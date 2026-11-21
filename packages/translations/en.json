@@ -1,0 +1,181 @@
+{
+  "app_name": "NAMMA OORU 360",
+  "app_tagline": "One App. Every Service. One Connected Community.",
+  "bilingual_badge": "Tamil + English",
+  "continue": "Continue",
+  "select_language": "Choose Language",
+  "select_language_sub": "Select your preferred language to proceed",
+  "english": "English",
+  "tamil": "தமிழ்",
+  "roles": {
+    "title": "How do you want to continue?",
+    "resident_title": "Resident",
+    "resident_desc": "Access community services, report issues, book services & more.",
+    "worker_title": "Worker / Service Provider",
+    "worker_desc": "Find jobs, receive service requests, manage work & grow your business.",
+    "admin_title": "Administration Web Portal",
+    "admin_desc": "Command center for community managers, supervisors & city moderators."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "sos": "SOS",
+    "map": "Map",
+    "activity": "Activity",
+    "profile": "Profile"
+  },
+  "home": {
+    "greeting": "Good Morning",
+    "default_area": "Semmancherry, Chennai",
+    "search_placeholder": "Search services, jobs, nearby help...",
+    "rain_alert_title": "Heavy Rain Alert",
+    "rain_alert_desc": "Rainfall expected in your area. Check flood updates ->",
+    "quick_services": "All Services",
+    "recent_activity": "Recent Community Activity",
+    "view_all": "View All",
+    "nearby_facilities": "Nearby Helplines & Facilities"
+  },
+  "services": {
+    "title": "All Services",
+    "subtitle": "Everything for your community",
+    "tabs": {
+      "all": "All",
+      "daily": "Daily",
+      "safety": "Safety",
+      "livelihood": "Livelihood",
+      "health": "Health"
+    }
+  },
+  "emergency": {
+    "title": "SOS Emergency",
+    "subtitle": "Get immediate help 24x7",
+    "press_hold": "SOS Press & Hold",
+    "holding_text": "Triggering Emergency Broadcast...",
+    "call_ambulance": "Call 108 Ambulance",
+    "call_police": "Call 100 Police",
+    "nearby_hospitals": "Nearby Hospitals",
+    "emergency_contacts": "Emergency Contacts",
+    "active_alert": "Emergency alert broadcasted to community ward responders."
+  },
+  "safety": {
+    "title": "Women & Child Safety",
+    "subtitle": "Your safety, our priority",
+    "safety_sos": "Safety SOS Alert",
+    "live_location": "Live Location (Trusted)",
+    "report_incident": "Report an Incident",
+    "safety_guidelines": "Safety Guidelines",
+    "trusted_contacts": "Trusted Contacts"
+  },
+  "civic": {
+    "title": "Civic Services",
+    "subtitle": "Report & track local issues",
+    "report_btn": "Report an Issue",
+    "categories": {
+      "garbage": "Garbage",
+      "drainage": "Drainage",
+      "road": "Road",
+      "streetlight": "Streetlight",
+      "water_leak": "Water Leak",
+      "others": "Others"
+    },
+    "issue_title": "Issue Title",
+    "issue_desc": "Describe the problem in detail",
+    "upload_photo": "Upload Photo / Evidence",
+    "submit": "Submit Complaint"
+  },
+  "healthcare": {
+    "title": "Healthcare Connect",
+    "subtitle": "Nearby care, bookings & camps",
+    "find_centres": "Find Centres",
+    "book_appointment": "Book Appointment",
+    "medical_camps": "Medical Camps",
+    "health_tips": "Health Tips",
+    "nearest_centre": "Nearest Primary Health Centre (PHC)",
+    "centre_name": "Perumbakkam PHC",
+    "centre_distance": "1.2 km away • Open (9 AM - 5 PM)"
+  },
+  "employment": {
+    "title": "Employment Hub",
+    "subtitle": "Find Jobs • Hire Workers",
+    "jobs_tab": "Jobs",
+    "hire_tab": "Hire a Service",
+    "apply_now": "Apply Now",
+    "verified_worker": "Verified Local Professional"
+  },
+  "waste": {
+    "title": "Waste Management",
+    "subtitle": "Clean & green community",
+    "request_pickup": "Request Pickup",
+    "collection_schedule": "Collection Schedule",
+    "recycling_centres": "Recycling Centres",
+    "segregation_guide": "Waste Segregation Guide"
+  },
+  "water": {
+    "title": "Water Management",
+    "subtitle": "Supply, report & conserve",
+    "status": "Supply Status",
+    "status_available": "Available (Next supply at 6:00 PM)",
+    "report_leakage": "Report Leakage",
+    "supply_timings": "Supply Timings",
+    "conservation_tips": "Water Conservation Tips"
+  },
+  "flood": {
+    "title": "Flood Management",
+    "subtitle": "Alerts, reports & support",
+    "current_risk": "Current Risk",
+    "risk_moderate": "Moderate - Low-lying water accumulation monitored",
+    "report_waterlogging": "Report Waterlogging",
+    "shelter_locations": "Shelter Locations",
+    "volunteer_support": "Volunteer Support",
+    "flood_alerts": "Flood Alerts & Safe Routes"
+  },
+  "community": {
+    "title": "Community Connect",
+    "subtitle": "Events, announcements & more",
+    "announcements": "Announcements",
+    "events": "Community Events",
+    "volunteering": "Volunteering",
+    "discussion": "Talk with Neighbours"
+  },
+  "assistant": {
+    "title": "AI Assistant",
+    "subtitle": "Your smart bilingual community guide",
+    "greeting": "How can I help you today in Semmancherry?",
+    "prompt_report": "Report a civic problem",
+    "prompt_job": "Find electrician or plumber work",
+    "prompt_schemes": "Government health schemes info",
+    "input_placeholder": "Ask in Tamil or English..."
+  },
+  "map": {
+    "title": "Community Map",
+    "subtitle": "Live Issues, Services & Facilities",
+    "filters": {
+      "all": "All",
+      "issues": "Issues",
+      "workers": "Workers",
+      "facilities": "Facilities"
+    },
+    "nearby_count": "Nearby Issues (3)"
+  },
+  "worker": {
+    "dashboard_title": "Worker Dashboard",
+    "verified_badge": "Verified Worker",
+    "online_status": "Availability (Online)",
+    "find_job_requests": "Find Job Requests",
+    "my_work": "My Work",
+    "earnings": "Earnings & Payouts",
+    "stats": {
+      "new_requests": "New Requests",
+      "ongoing": "Ongoing",
+      "completed": "Completed"
+    }
+  },
+  "admin": {
+    "title": "Admin Web Portal",
+    "subtitle": "Community Control Room",
+    "residents_count": "Residents",
+    "workers_count": "Workers",
+    "complaints_count": "Complaints",
+    "emergencies_count": "Emergencies"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "namma-ooru-360",
+  "version": "1.0.0",
+  "description": "NAMMA OORU 360 - One App. Every Service. One Connected Community.",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace=server run dev",
+    "dev:resident": "npm --workspace=apps/resident-mobile run dev",
+    "dev:admin": "npm --workspace=apps/admin-web run dev",
+    "dev": "npm --workspace=apps/resident-mobile run dev",
+    "build": "npm run build --workspaces"
+  },
+  "keywords": [
+    "civic-tech",
+    "smart-city",
+    "community",
+    "bilingual",
+    "tamil",
+    "react",
+    "express"
+  ],
+  "author": "NAMMA OORU 360 Team",
+  "license": "MIT"
+}
